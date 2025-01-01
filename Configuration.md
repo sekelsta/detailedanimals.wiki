@@ -23,7 +23,7 @@ With the default setting, each animal provides 1 meat item per 4 kg (9 lbs) live
 ### InbreedingResistance
 Affects the fertility reduction when animals are inbred. Higher numbers mean fewer penalties for inbreeding.
 
-**Default: 0.5**
+**Default: 0.6**
 
 **Recommended: 0.5 to 0.8**
 
