@@ -14,14 +14,18 @@ Valid options:
 ### AnimalMeat
 Multiplies the meat and fat that animals provide when killed.
 
-Default 0.25 - this value matches vanilla's numbers as closely as possible while still being consistent across species, but I believe it to be about 1/4 of what would be realistic for the player needing 1500-2000 satiety per day.
+**Default 0.25** - this value matches vanilla's numbers as closely as possible while still being consistent across species, but I believe it to be about 1/4 of what would be realistic for the player needing 1500-2000 satiety per day.
+
+**Recommended: 0.2 to 1.0**
 
 With the default setting, each animal provides 1 meat item per 4 kg (9 lbs) live weight. So a 4 kg (9 lb) hare gives on average 1 redmeat and a 450 kg (990 lb) moose gives on average 112 redmeat.
 
 ### InbreedingResistance
 Affects the fertility reduction when animals are inbred. Higher numbers mean fewer penalties for inbreeding.
 
-Default: 0.5
+**Default: 0.5**
+
+**Recommended: 0.5 to 0.8**
 
 Allowed range: 0.05 to 0.9
 
