@@ -25,7 +25,7 @@ Default: 0.5
 
 Allowed range: 0.05 to 0.9
 
-This value affects what data is attached to animals when the game spawns them. If changed, it will only affect newly spawned animals, not existing animals or their offspring.
+This value affects the likelihood that animals will be created with certain genes when the game spawns them. If changed, it will only affect newly spawned animals, not existing animals or their offspring. The same effect on an animal can be accomplished entirely in-game through [genetic purging](https://en.wikipedia.org/wiki/Genetic_purging), which happens naturally if animals are inbred.
 
 ### ConfigVersion
 Currently does nothing. In the future, if I change a default setting, this may be used to check whether the value was at the old default and so should be updated to the new one. Best leave it be.
