@@ -1,0 +1,1 @@
+Pig gestation length: https://www.jstor.org/stable/3798986
