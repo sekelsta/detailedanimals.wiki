@@ -22,4 +22,4 @@ With the default setting, each animal provides 1 meat item per 4 kg (9 lbs) live
 If true, animals will provide more meat on worlds with a higher daysPerMonth value and vice versa. On worlds set to 30 days per month, this scales the amount of meat closer to what the animals should realistically provide assuming the player needs 1500-2000 satiety per day and that meat gained is about 30-50% of live weight.
 
 ### ConfigVersion
-Currently does nothing. In the future, if I change a default setting, this may be used to check whether the value was at the old default and so should be updated to the new one. Best leave it be.
+Used to update default values for existing configs. If you want full manual control over your configuration file, set it to -1.
